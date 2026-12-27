@@ -11,7 +11,7 @@ Bu proje, Python'da [Spyne](http://spyne.io/) kütüphanesi kullanılarak geliş
 * **SOAP Protokolü:** Spyne kütüphanesi ile SOAP 1.1 protokolünü destekler.
 * **Veritabanı Entegrasyonu:** Oracle veritabanı ile etkileşim için `oracledb` kütüphanesini kullanır.
 * **Rate Limiting:** Upstash Redis kullanarak API isteklerini sınırlar.
-* **Docker Desteği:** Kolay kurulum ve dağıtım için Docker kullanır[cite: 1].
+* **Docker Desteği:** Kolay kurulum ve dağıtım için Docker kullanır.
 
 ## Teknolojiler
 
@@ -20,7 +20,7 @@ Bu proje, Python'da [Spyne](http://spyne.io/) kütüphanesi kullanılarak geliş
 * lxml
 * oracledb
 * Upstash Redis
-* Docker [cite: 1]
+* Docker
 * Oracle Database
 
 ## Kurulum
@@ -40,17 +40,17 @@ Bu proje, Python'da [Spyne](http://spyne.io/) kütüphanesi kullanılarak geliş
     ```
 
 2.  **Oracle Ağı:**
-    Eğer harici bir Oracle veritabanı ağı kullanıyorsanız (`oracle-network` gibi [cite: 1]), bu ağın mevcut olduğundan emin olun veya oluşturun:
+    Eğer harici bir Oracle veritabanı ağı kullanıyorsanız (`oracle-network` gibi), bu ağın mevcut olduğundan emin olun veya oluşturun:
     ```bash
     docker network create oracle-network
     ```
     Oracle veritabanı konteynerinizin de bu ağa bağlı olduğundan emin olun.
 
 3.  **Ortam Değişkenleri:**
-    `docker-compose.yaml` dosyasını [cite: 1] veya sistem ortam değişkenlerini kendi Oracle DB ve Upstash Redis bilgilerinizle güncelleyin:
-    * `ORACLE_USER`: Oracle kullanıcı adınız[cite: 1].
-    * `ORACLE_PASSWORD`: Oracle şifreniz[cite: 1].
-    * `ORACLE_DSN`: Oracle DSN (Data Source Name) bilginiz (örneğin, `your_oracle_host:1521/your_service_name`)[cite: 1].
+    `docker-compose.yaml` dosyasını veya sistem ortam değişkenlerini kendi Oracle DB ve Upstash Redis bilgilerinizle güncelleyin:
+    * `ORACLE_USER`: Oracle kullanıcı adınız.
+    * `ORACLE_PASSWORD`: Oracle şifreniz.
+    * `ORACLE_DSN`: Oracle DSN (Data Source Name) bilginiz (örneğin, `your_oracle_host:1521/your_service_name`).
     * (Gerekirse `soap_api.py` içinde) Upstash Redis URL ve Token. *Not: Güvenlik nedeniyle hassas bilgileri doğrudan koda yazmak yerine ortam değişkenleri veya yapılandırma dosyaları kullanmak daha iyidir.*
 
 4.  **Veritabanı Tablolarını Oluşturun:**
@@ -95,7 +95,7 @@ Bu proje, Python'da [Spyne](http://spyne.io/) kütüphanesi kullanılarak geliş
     ```bash
     docker-compose up --build
     ```
-    API, `http://localhost:8000` adresinde çalışmaya başlayacaktır[cite: 1].
+    API, `http://localhost:8000` adresinde çalışmaya başlayacaktır.
 
 ## API Kullanımı
 
